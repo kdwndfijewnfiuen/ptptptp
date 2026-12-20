@@ -1,6 +1,9 @@
+
 include $(THEOS)/makefiles/common.mk
 
 TWEAK_NAME = @@PROJECTNAME@@
+
+ARCHS = arm64
 
 $(TWEAK_NAME)_FILES = Tweak.xm MemoryPatch.cpp
 
