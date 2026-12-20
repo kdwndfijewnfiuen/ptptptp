@@ -1,4 +1,4 @@
-#import <r16Menu/Headers/r16Menu.h>
+#import <r16menu/Headers/r16Menu.h>
 
 // Menu instance is declared in Tweak.xm.
 
