@@ -1,5 +1,5 @@
 #import "Menu.h"
-#import "r16Menu/Headers/MemoryPatch.hpp"
+#import "r16menu/Headers/MemoryPatch.hpp"
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 #include <vector>
