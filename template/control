@@ -1,10 +1,10 @@
-Package: @@PACKAGENAME@@
-Name: @@APPNAME@@ Modmenu
+
+Package: ywpmod
+Name: YWP Modmenu
 Depends: mobilesubstrate, com.rednick16.r16menu
-Version: @@APPVERSION@@
+Version: 1.0
 Architecture: iphoneos-arm
-Description: @@APPNAME@@ Menu by @@USER@@!
-Maintainer: @@USER@@
-Author: @@USER@@
+Description: YWP Menu
+Maintainer: YWP
+Author: YWP
 Section: Tweaks
-Homepage: @@SITE@@
