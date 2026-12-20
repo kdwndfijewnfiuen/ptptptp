@@ -1,7 +1,7 @@
 
 include $(THEOS)/makefiles/common.mk
 
-TWEAK_NAME = @@PROJECTNAME@@
+TWEAK_NAME = ywpmod
 
 ARCHS = arm64
 
