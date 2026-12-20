@@ -1,0 +1,50 @@
+name: Build PuniPuni r16Menu
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Theos
+        uses: Randomblock1/theos-action@v1
+
+      - name: Show build configuration
+        run: |
+          cd template
+          echo "=== Makefile ==="
+          cat Makefile
+          echo "=== Source files ==="
+          find . -maxdepth 3 -type f | sort
+          echo "=== Architecture ==="
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Build package
+        run: |
+          cd template
+          make clean || true
+          set -o pipefail
+          make package FINALPACKAGE=1 V=1 2>&1 | tee build.log
+
+      - name: Upload build logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: PuniPuni-Build-Logs
+          path: template/build.log
+          if-no-files-found: ignore
+
+      - name: Upload DEB
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: PuniPuni-DEB
+          path: template/packages/*.deb
