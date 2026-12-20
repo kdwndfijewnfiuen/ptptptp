@@ -1,4 +1,4 @@
-#include "r16Menu/Headers/MemoryPatch.hpp"
+#include "r16menu/Headers/MemoryPatch.hpp"
 #include <mach/mach.h>
 #include <mach/mach_vm.h>
 #include <mach-o/dyld.h>
